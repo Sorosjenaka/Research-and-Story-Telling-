@@ -1,0 +1,23 @@
+# Secrets & local environment
+.env
+.env.*
+*.key
+*.pem
+mcp_config.json
+
+# Heavy media & renders (keep GitHub repo lightweight & fast)
+*.mp4
+*.mov
+*.wav
+*.mp3
+shots/
+thumbs/
+qc_sheets/
+review/
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
