@@ -44,6 +44,7 @@ Setelah paham, tunggu perintah topik episode baru dari saya (atau tawarkan 3 sar
 | [`04_PORTABLE_PYTHON_TOOLS/`](./04_PORTABLE_PYTHON_TOOLS/) | Skrip Python portabel (lintas OS/folder): audit otomatis `56/56` gambar `2K` (`>= 2500px`, anti-duplikat, buat contact sheet QC) & generator otomatis Hero Thumbnail `1920×1080` + 4 End-Card `1080×1920`. |
 | [`05_REFERENCE_EPISODES/`](./05_REFERENCE_EPISODES/) | Contoh nyata **3 episode lengkap** (teks & blueprint murni tanpa biner berat): **EP01** (*Hotel New World 1986*), **EP02** (*Barings Bank Account 88888 1995*), dan **EP03** (*Tokyo 300 Million Yen Heist 1968*). |
 | [`06_TOOLS_AND_DEVICE_SETUP.md`](./06_TOOLS_AND_DEVICE_SETUP.md) | **Manifest Lengkap Repo GitHub & Setup Device Baru**: daftar 16+ repo GitHub wajib (`rea-video`, `moodreel`, `open-seo/deslop`, `earshot`, `Clipwing/skills`, `codebase-memory-mcp`, `hyperframes`, `open-design`, `storytold`, `yt-dlp`, `FFmpeg`, dll.) + prompt 1-klik auto-install di laptop baru. |
+| [`07_CHANNEL_BRANDING/`](./07_CHANNEL_BRANDING/) | **Aset PP, Banner YT, Cover FB Pro & Bio Profil Siap Copas**: `YT_PP_800x800.png`, `YT_BANNER_2560x1440_EDITORIAL.png`, `FB_COVER_1640x624_EDITORIAL.png`, dan [`CHANNEL_BIOS_YT_AND_FB.md`](./07_CHANNEL_BRANDING/CHANNEL_BIOS_YT_AND_FB.md). |
 
 ---
 
