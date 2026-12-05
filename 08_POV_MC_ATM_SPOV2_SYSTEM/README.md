@@ -10,6 +10,7 @@ Seluruh formula di folder ini adalah hasil bedah forensik (`yt-dlp` + `moodreel`
 
 | File | Fungsi |
 | :--- | :--- |
+| [`00_CHANNEL_NICHE_LOCK_AND_10_EPISODE_ROADMAP.md`](./00_CHANNEL_NICHE_LOCK_AND_10_EPISODE_ROADMAP.md) | **KUNCI NICHE RESMI (Pilar 1 + Pilar 3: Real-World Crisis, Survival & Modern System Trap POV)** + Bio YT/FB bersih + Bank 10 Ide Episode Siap Produksi! |
 | [`01_FORENSIC_AND_8_CASINO_PSYCHOLOGY.md`](./01_FORENSIC_AND_8_CASINO_PSYCHOLOGY.md) | Bukti data keras (kenapa POV-MC menang 20×–243× dari fakta), 3 Mesin ATM, dan **8 Mekanisme Psikologi Kasino** diterapkan ke video. |
 | [`02_PROMPT_RESEARCH_POV_MC_ATM.md`](./02_PROMPT_RESEARCH_POV_MC_ATM.md) | **Prompt Research Siap Copas**: riset ide pakai 3 Mesin ATM + 4-Layer Mutation + Filter Kasino + *Mute Image Test* Thumbnail. |
 | [`03_PROMPT_MASTER_SCRIPT_POV_MC_CASINO.md`](./03_PROMPT_MASTER_SCRIPT_POV_MC_CASINO.md) | **Prompt Master Script Siap Copas**: `>= 12–16× YOU/min`, `0× I`, Hook 5 Detik Brutal, 4 Checkpoint Zeigarnik, 2× Sunk-Cost Choice, 2× Near-Miss, `S-POV2` Stickman, 5 Silence Drops, DESLOP, dan 4-Part Shorts (`35–55` char + broad hashtags). |

@@ -15,8 +15,10 @@ PRINSIP MUTLAK (ANTI-FAKTA KERING):
 - DILARANG mengusulkan judul bergaya kuliah Wikipedia (*"Why Did X Happen?"*, *"The History of X"*, *"10 Facts About X"*).
 
 TUGAS KAMU UNTUK PERMINTAAN INI:
-Cari dan rancang **[JUMLAH, misal: 5]** kandidat ide episode + pilih **1 JUARA UTAMA** untuk dibuatkan **`01_POV_EXPERIENCE_DOSSIER.md`** lengkap, di niche/tema:
-**[TULIS TEMA/NICHE ATAU KOSONGKAN UNTUK BEBAS — misal: Survival Sejarah / Eksperimen Tubuh & Psikologi / Krisis Ekonomi & Dunia Kerja / Skenario Ekstrem / Misteri dari Sudut Orang Dalam]**
+Cari dan rancang **[JUMLAH, misal: 5]** kandidat ide episode + pilih **1 JUARA UTAMA** untuk dibuatkan **`01_POV_EXPERIENCE_DOSSIER.md`** lengkap, di niche terkunci channel kita (**`Real-World Crisis, Survival & Modern System Trap POV`** — lihat `00_CHANNEL_NICHE_LOCK_AND_10_EPISODE_ROADMAP.md`):
+- **Pilar 1 (`60%`)**: Real-World Crisis & Extreme Survival POV (bencana nyata, isolasi ekstrem, malam bersejarah hidup-mati)
+- **Pilar 3 (`40%`)**: Money, Power & Modern System Trap POV (skandal uang, spionase tech, perampokan digital, krisis ekonomi/AI modern — High RPM)
+Pilih pilar untuk batch ini: **[Pilar 1 / Pilar 3 / Campuran 3 Pilar 1 + 2 Pilar 3]**
 Target bahasa & audiens: **[English US/Global ATAU Bahasa Indonesia]**
 
 ---
