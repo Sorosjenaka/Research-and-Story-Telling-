@@ -82,11 +82,11 @@ Hasilkan **5 file siap produksi** (JANGAN render `.mp4` atau generate TTS dulu):
 4. **`SHORTS_UPLOAD_PACK_EPXX.md`**: Judul pendek **`35–55` karakter** (DILARANG paragraf panjang!), deskripsi 2–3 baris alami, dan **5–6 hashtag jangkauan luas (*Broad-Reach*, DILARANG hashtag mikro sempit dari isi video!)**.
 5. **`prompts_epXX_spov2.json` + `batch1.txt`..`batch7.txt`**: Seluruh Master Plates + `T1_EPXX_THUMB_RAW_2K` memakai Style Lock **`S-POV2` Stickman Cinema** (`NO skin tone`, `NO cloth sleeves`, `exact 2 thin black stick arms + white gloves`, `NO text`, `NO gore`, `16:9`, `Nano Banana 2.1`, wajib download **`2K Resolusi ditingkatkan`**). Bagi `9–10` prompt/batch (`x1`) atau `5` prompt/batch (`x2`).
 
-### AUDIT MANDIRI 6 DIMENSI (AUTO-REJECT < 85/100 ATAU 1 DIMENSI < 80 -> WAJIB REWRITE!)
-1. **Hook 0–5 Detik & Cold Open (`25%`)**
-2. **Kepadatan POV-MC & Ego-Mirror (`20%`)** — Hitung riil `YOU/YOUR >= 12×/menit` & `0×` narator `"I"`
-3. **8 Mekanisme Psikologi Kasino (`20%`)** — 4 Checkpoint, 2+ Near-Miss, 2+ Sunk-Cost Choices, 1 Myth-Flip, 1 Bookend
-4. **Visual `S-POV2` Stickman & Thumbnail Non-Template (`15%`)** — Lulus *Mute Image Test*, 10+ `FP-GLOVES`, 0 gore, 0 bug anatomi
-5. **DESLOP & Natural Spoken Flow (`10%`)**
-6. **Packaging Synergy Title × Thumb × Shorts (`10%`)** — Shorts judul `35–55` char + broad hashtags
+### AUDIT MANDIRI 6 DIMENSI + MARIO JOOS 6-GATE RETENTION (AUTO-REJECT < 85/100 ATAU 1 DIMENSI < 80 -> WAJIB REWRITE!)
+1. **Hook 0-5 Detik & Cold Open (`25%`)**
+2. **Kepadatan POV-MC & Ego-Mirror (`20%`)** - Hitung riil `YOU/YOUR >= 12x/menit` & `0x` narator `"I"`
+3. **8 Mekanisme Psikologi Kasino + Mario Joos 3-Level & Kill-Test (`20%`)** - 4 Checkpoint, 2+ Near-Miss, 2+ Sunk-Cost Choices, 1 Myth-Flip, 1 Bookend, PLUS wajib lulus `09_MARIO_JOOS_6GATE_RETENTION_ENGINE.md`: **0 *implied repetition***, **0 *non-progressive scenes* (`BEFORE != AFTER`)**, dan setiap blok `5-10s` memberi nilai praktis/emosi berbeda!
+4. **Visual `S-POV2` Stickman, Evolusi Stem Audio & Dual Enjoyment (`15%`)** - Lulus *Mute Image Test*, 10+ `FP-GLOVES`, peta evolusi stem `Tone.js` (`base/mid/top` tiap `15-25s`), **Hedonic + Eudaimonic**, dan **Peak-End Rule**!
+5. **DESLOP, Wide Appeal & Natural Spoken Flow (`10%`)** - Nol jargon/referensi asing yang mengasingkan penonton umum!
+6. **Packaging Synergy Title x Thumb x Shorts (`10%`)** - Shorts judul `35-55` char + broad hashtags
 ```

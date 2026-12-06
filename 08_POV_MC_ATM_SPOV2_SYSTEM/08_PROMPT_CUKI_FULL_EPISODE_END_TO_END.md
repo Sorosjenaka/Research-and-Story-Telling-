@@ -15,6 +15,7 @@ Baca WAJIB seluruh folder **`08_POV_MC_ATM_SPOV2_SYSTEM/`** sebelum mulai:
 - `03_PROMPT_MASTER_SCRIPT_POV_MC_CASINO.md` (Aturan Naskah POV-MC + DESLOP + 4-Part Shorts)
 - `04_STYLE_BIBLE_SPOV2_STICKMAN_AND_THUMBNAILS.md` (Style Lock `S-POV2` Stickman + 5 Arketipe Thumbnail Non-Template `A1–A5`)
 - `05_ATM_MUTATION_BLUEPRINT.md` (4-Layer ATM Mutation)
+- `09_MARIO_JOOS_6GATE_RETENTION_ENGINE.md` (Mario Joos 6-Gate Retention Engine: 3-Level Audit, Kill-Test Implied Repetition & Non-Progressive Scenes, Wide Appeal Filter, Evolusi Stem Tone.js 3-Layer, Dual Enjoyment Hedonic+Eudaimonic, Peak-End Rule!)
 - `06_SAMPLE_1MIN_PACKAGE/TYPOGRAPHY_STYLE_SHEET_SPOV2.png` (WAJIB lihat langsung gaya teksnya!)
 
 TUGAS KAMU SEKARANG — PRODUKSI FULL EPISODE END-TO-END:
@@ -67,7 +68,7 @@ Ini gerbang kualitas paling penting di sisi suara! **DILARANG** men-generate 10 
 1. **Master Video `16:9` (`1920×1080 @ 30fps`, `libx264 -tune animation -crf 22 -preset medium -pix_fmt yuv420p -movflags +faststart`)**:
    - Sub-Beat Splitting + kamera **Surge-and-Hold** (Hold tenang + *Snap Punch-In `+30%`* di momen shock/twist + *Irony Pull-Out* — nol Ken Burns lambat monoton!).
    - Selipkan **`18–22` Kartu Interstitial Krem Bersih (`#FAF6ED`)** ala Panel 03 `TYPOGRAPHY_STYLE_SHEET_SPOV2.png` (Checkpoint 1–4, Choice Prompts, Keyword Reset) untuk ritme `30–38` beats/menit.
-   - **Audio Diegetik (`earshot` 100%) + 5 Dead Silence Drops (`0.6–0.8s`)**: Setiap kejadian visual/cerita wajib punya foley nyata yang nempel tepat di frame aksi + arsitektur **`Build -> Drop (hening total -inf) -> Hit`** pada 5 puncak ketegangan!
+   - **Audio Diegetik (`earshot` 100%) + Evolusi Musik Multi-Layer (`scripts/render_tone_evolving_stems_longform.py`) + 5 Dead Silence Drops (`0.6-0.8s`)**: DILARANG memutar 1 loop musik datar 2 menit penuh! Gunakan 3 layer stem `Tone.js` (`base`, `mid`, `top`, HARAM `Tone.Freeverb`) dan ubah komposisi stem (tambah bass/arp/perkusi atau cabut drum saat refleksi) setiap `15-25 detik`, dipadukan foley diegetik + non-diegetik + arsitektur **`Build -> Drop (hening total -inf) -> Hit`** pada 5 puncak ketegangan!
    - Master audio wajib `-14.0 ± 0.3 LUFS`, post-AAC True Peak `<= -1.2 dBFS` (pakai `highpass=f=38,lowpass=f=15500,alimiter=limit=0.72:attack=0.5:release=30:level=false`), tanam `attached_pic` TANPA `-shortest`.
    - **Subtitle & `.srt` 16:9**: Ekspor **`EPXX_16x9.srt`** 100% sinkron audio (`-0.05s` *look-ahead*, 0 kebocoran AI/tanda baca `; : — ...`) + buat versi bersih (tanpa burned-in dialog, hanya max 6–7 editorial archival cues tipis ala Panel 02) ATAU ikuti aturan clean 1-line subtitle sesuai kebutuhan preview.
 2. **4-Part Sequential Shorts `9:16` (`1080×1920`, `40–42s` per Part, `CRF 21`) + 4 File `.srt` + `SHORTS_UPLOAD_PACK_EPXX.md`**:
